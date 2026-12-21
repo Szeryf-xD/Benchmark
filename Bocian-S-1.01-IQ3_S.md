@@ -1,3 +1,11 @@
+``` 
+ ./build/bin/llama-server \
+  -m "/Bocian-35B-A3B-GGUF/Bocian-S-1.01-IQ3_S.gguf" \
+  --ple /Bocian-35B-A3B-GGUF/Bocian-S-1.01-ple-Q4_0.gguf \
+  -c 131072 \
+  --host 127.0.0.1 \
+  --port 18080
+ ```
 # Pytanie 1:
 Odpowiedz na poniższe zadanie, używając wyłącznie języka polskiego.
 
