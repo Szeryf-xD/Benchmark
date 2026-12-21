@@ -1,4 +1,4 @@
-# Pytanie 2
+# Pytanie 2 - Bocian vs Polish-Lora
 Przeanalizowałem obie odpowiedzi. Mam dość ciekawy wniosek: **Bocian próbuje budować bardzo rozbudowaną analizę, natomiast Polish-LoRA częściej trafia w sedno, używając mniejszej liczby słów.**
 
 Ale jest tutaj coś ważniejszego niż sama poprawność analizy. Widać różnicę w jakości generowania polskiego tekstu, szczególnie w doborze słownictwa, terminologii i kontroli nad własnymi wypowiedziami.
