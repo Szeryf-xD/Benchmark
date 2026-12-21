@@ -1,3 +1,4 @@
+# Pytanie 1
 To jest ciekawy wynik. Oba modele dobrze radzą sobie z polszczyzną, ale różnią się sposobem interpretowania logiki zdania. Co ważniejsze, **Polish-LoRA zauważył szczegół, który Bocian pominął.**
 
 ## **1. Porównanie odpowiedzi**
