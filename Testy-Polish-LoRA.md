@@ -163,3 +163,31 @@ Odpowiedz:
 7. Wskaż, których informacji nie można jednoznacznie wywnioskować z rozmowy.
 
 Nie ograniczaj się do analizy słownikowej. Zwróć uwagę na kontekst, relacje między rozmówcami, humor i podwójne znaczenie wypowiedzi.
+
+Odpowiedz 4
+**1. Czy rozmówcy mówią dosłownie, czy posługują się ironią?**
+Cała rozmowa to żarcik zbudowany na ironii i dwuznacznościach. Sąsiad mówi „pewnie pole samo się orało" — oczywista przesada (żaden ciągnik nie orze sam). Rolnik odpowiada jeszcze mocniej: „jak skończy, to sąsiadowi za darmo zaorze" — czyli ironicznie udaje, że sąsiad będzie korzystał z jego pomocy. Ostatnia riposta („poczucie humoru miałem wcześniej") odwraca znaczenie wypowiedzi do góry nogami. Czyli: dosłownie nikt tego nie mówi, ale każdy rozmówca wie, że chodzi o żart.
+
+**2. Jaka jest intencja pierwszej wypowiedzi sąsiada?**
+Drobne, przyjazne docinanie: sąsiad lekko szydzi z entuzjazmu rolnika, dowcipkując, że po kupieniu potężnego ciągnika „nie trzeba będzie nawet orki". To typowa, sąsiedzka złośliwość w formie komplementu pod przykrywką pretensji — nie chodzi o żadną realną skargę, tylko o żartobliwe „pochwalenie się" i zazdrość.
+
+**3. Czy rolnik rozumie żart sąsiada, czy odbiera go jako krytykę?**
+Rolnik z całą pewnością go rozumie — bo odpowiada w tej samej konwencji ironii („za darmo zaorze sąsiadowi"), co oznacza, że traktuje wypowiedź jako żart, a nie jako obrażanie. Rolnik nie jest w żadnym sensie urażony; wręcz „odgrywa" sąsiadowi w tej samej grze.
+
+**4. Co sugeruje ostatnia wypowiedź rolnika o relacjach między sąsiadami?**
+Że relacja jest dobra, ale ma w sobie też rywalizację i wzajemne „docinanie". Rolnik odwraca kota ogonem: nie kupił ciągnika z dumy ani potrzeby, ale żeby sąsiad „nie mógł ciągle pożyczać" — czyli żartem przyznaje, że sąsiad regularnie korzysta z jego sprzętu, a kupno nowego to sposób na uwolnienie się od tego obowiązku. To dowcipna, ale jednoznaczna krytyka cudzego zachowania (pożyczania bez zaproszenia).
+
+**5. Czy w rozmowie pojawia się ukryta krytyka zachowania sąsiada?**
+Tak — w ostatniej wypowiedzi. Rolnik mówi wprost: sąsiad „ciągle pożyczał" jego stary ciągnik. To ukryta, ale wyrazista krytyka: sąsiad za dużo korzysta z cudzego sprzętu. Cała reszta rozmowy to „pakowanie" tej krytyki w żart, żeby nie była otwarcie agresywna.
+
+**6. Różnica między ironią, sarkazmem i żartem sytuacyjnym:**
+- **Ironia** — mówimy odwrotnie niż myślimy, ale w łagodny, humorystyczny sposób („pole samo się orało"). Nie ma w niej złośliwości; raczej dowcip.
+- **Sarkazm** — ironia z ostrzem: mówi się odwrotnie, żeby zaatakować, wyższać albo krytykować („masz świetny pomysł, tylko nikt go nie lubi"). W tym dialogu nie ma sarkazmu — sąsiad i rolnik nie obrażają się nawzajem, tylko żartują.
+- **Żart sytuacyjny** — humor wynika z okoliczności, nie z treści słów. Tu: absurdalna sytuacja sąsiada, który ma ciągnik, ale „samo pole się nie ore" — komiczna niekonsekwencja między „200 KM" a brakiem realnej pracy.
+
+**7. Których informacji nie można jednoznacznie wywnioskować?**
+- Czy sąsiad faktycznie pożyczał ciągnik — i jak często (rolnik mówi „ciągle", ale to jego ocena).
+- Czy sąsiad kupił nowy ciągnik, czy tylko się nim chwali — rozmowa nie podaje.
+- Czy rolnik był wcześniej urażony, czy od razu żartował — nie wiadomo, bo „poczucie humoru miałem wcześniej" to dowcip, nie informacja.
+- Czy relacja między sąsiadami jest naprawdę przyjazna, czy raczej pełna napięć — rozmowa to tylko jeden, krótki epizod.
+- Czy kupno ciągnika to faktycznie skutek „pożyczania", czy tylko dowcipne uzasadnienie.
