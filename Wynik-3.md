@@ -1,3 +1,4 @@
+# Pytanie 3 - Bocian vs Polish-Lora
 Ten test jest znacznie ciekawszy niż poprzedni. Tym razem oba modele rozpoznały główną pułapkę, ale różnią się precyzją terminologiczną i jakością rozumowania.&#x20;
 
 Moja ocena: **Polish-LoRA ponownie wypada lepiej w analizie językowej, natomiast Bocian prezentuje bardziej rozbudowaną argumentację.**
