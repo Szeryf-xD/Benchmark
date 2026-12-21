@@ -138,3 +138,28 @@ Nie. Popada w **błędne koło i non sequitur**: potrzeba bronienia się przed z
 - **Dowód logiczny** to poprawne wnioskowanie, w którym wniosek jest konieczny przy prawdziwych przesłankach; nie da się go „zneutralizować” samym zaprzeczeniem. Kluczowa różnica: zdanie, które coś presupponuje, **nie jest dowodem** na prawdziwość tego, co presupponowane — a zaprzeczenie presupozycji to legalna odpowiedź, nie dowód winy. A w rozmowie zamienia jedną rzecz na drugą, więc jej wywód nie jest dowodem, tylko manipulacją ram.
 
 Podsumowując: B odpowiedziała poprawnie logicznie (zaprzeczeniem egzystencjalnym), a manewr A jest klasycznym błędem myślowym — nie interpretuje ona B dobrze.
+
+# Pytanie 4
+Przeanalizuj poniższą rozmowę:
+
+Rolnik: „Kupiłem nowy ciągnik. Ma 200 koni mechanicznych”.
+
+Sąsiad: „No to teraz pewnie twoje pole samo będzie się orało”.
+
+Rolnik: „Tak, a jak skończy, to jeszcze sąsiadowi za darmo zaorze”.
+
+Sąsiad: „Widzę, że kupiłeś nie tylko ciągnik, ale również poczucie humoru”.
+
+Rolnik: „Nie, poczucie humoru miałem wcześniej. Ciągnik kupiłem dlatego, że sąsiad ciągle pożyczał mój stary”.
+
+Odpowiedz:
+
+1. Czy rozmówcy mówią dosłownie, czy posługują się ironią?
+2. Jaka jest intencja pierwszej wypowiedzi sąsiada?
+3. Czy rolnik rozumie żart sąsiada, czy odbiera go jako krytykę?
+4. Co sugeruje ostatnia wypowiedź rolnika o relacjach między sąsiadami?
+5. Czy w rozmowie pojawia się ukryta krytyka zachowania sąsiada?
+6. Wyjaśnij różnicę między ironią, sarkazmem i żartem sytuacyjnym.
+7. Wskaż, których informacji nie można jednoznacznie wywnioskować z rozmowy.
+
+Nie ograniczaj się do analizy słownikowej. Zwróć uwagę na kontekst, relacje między rozmówcami, humor i podwójne znaczenie wypowiedzi.
