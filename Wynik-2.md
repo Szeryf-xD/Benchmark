@@ -2,7 +2,31 @@ Przeanalizowałem obie odpowiedzi. Mam dość ciekawy wniosek: **Bocian próbuje
 
 Ale jest tutaj coś ważniejszego niż sama poprawność analizy. Widać różnicę w jakości generowania polskiego tekstu, szczególnie w doborze słownictwa, terminologii i kontroli nad własnymi wypowiedziami.
 
-## **1. Test ironii i kontekstu – Bocian**
+## **1. Porównanie jakości polszczyzny**
+
+Moja ocena tych konkretnych odpowiedzi:
+
+| Kryterium                   | Bocian | Polish-LoRA |
+| --------------------------- | ------ | ----------- |
+| Rozumienie ironii           | 4,5    | 4,5         |
+| Interpretacja kontekstu     | 4      | 4,5         |
+| Poprawność terminologii     | 2,5    | 3,5         |
+| Gramatyka i słownictwo      | 2,5    | 4           |
+| Naturalność wypowiedzi      | 3      | 4,5         |
+| Unikanie nadinterpretacji   | 2,5    | 4           |
+| Zwięzłość i komunikatywność | 3      | 4,5         |
+
+**Wynik orientacyjny**
+
+Bocian\
+**3,3 / 5**
+
+Polish-LoRA\
+**4,2 / 5**
+
+Subiektywna ocena jakości odpowiedzi, nie pomiar ogólnej inteligencji modeli.
+
+## **2. Test ironii i kontekstu – Bocian**
 
 **Mocne strony:**
 
@@ -36,7 +60,7 @@ To nie są subtelne różnice stylistyczne. To błędy w generowaniu polskich s�
 
 Jest też jeden ciekawy przypadek: Bocian zauważył różnicę między uruchamianiem komputera a uruchamianiem przeglądarki. To słuszna obserwacja, ale następnie przypisał autorowi celowe wykorzystanie tej różnicy jako żartu. Tego nie można stwierdzić na podstawie samego tekstu.
 
-## **2. Test ironii i kontekstu – Polish-LoRA**
+## **3. Test ironii i kontekstu – Polish-LoRA**
 
 Tutaj odpowiedź jest znacznie bardziej zwarta.
 
@@ -62,26 +86,3 @@ Ten ostatni przypadek jest szczególnie interesujący. Model prawdopodobnie pomi
 
 Nie oznacza to automatycznie słabego rozumienia polskiego, ale jest to wada jakości generowania.
 
-## **3. Porównanie jakości polszczyzny**
-
-Moja ocena tych konkretnych odpowiedzi:
-
-| Kryterium                   | Bocian | Polish-LoRA |
-| --------------------------- | ------ | ----------- |
-| Rozumienie ironii           | 4,5    | 4,5         |
-| Interpretacja kontekstu     | 4      | 4,5         |
-| Poprawność terminologii     | 2,5    | 3,5         |
-| Gramatyka i słownictwo      | 2,5    | 4           |
-| Naturalność wypowiedzi      | 3      | 4,5         |
-| Unikanie nadinterpretacji   | 2,5    | 4           |
-| Zwięzłość i komunikatywność | 3      | 4,5         |
-
-**Wynik orientacyjny**
-
-Bocian\
-**3,3 / 5**
-
-Polish-LoRA\
-**4,2 / 5**
-
-Subiektywna ocena jakości odpowiedzi, nie pomiar ogólnej inteligencji modeli.
