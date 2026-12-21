@@ -4,7 +4,33 @@ Ten test pokazuje dość wyraźną różnicę między modelami. **Polish-LoRA le
 
 Oba modele rozpoznały humor, ale oba też dopowiedziały kilka rzeczy, których nie ma w tekście.
 
-## **1. Analiza modelu Bocian**
+## **1. Bezpośrednie porównanie**
+
+Moja ocena tych konkretnych odpowiedzi:
+
+| Kryterium                      | Bocian | Polish-LoRA |
+| ------------------------------ | ------ | ----------- |
+| Rozpoznawanie humoru           | 3      | 4           |
+| Rozumienie kontekstu           | 3      | 4,5         |
+| Wykrywanie podtekstów          | 3,5    | 4,5         |
+| Oddzielanie faktów od domysłów | 2,5    | 3,5         |
+| Naturalność polszczyzny        | 2,5    | 4,5         |
+| Precyzja interpretacji         | 2,5    | 4           |
+| Spójność wypowiedzi            | 3      | 4           |
+
+**Wynik testu**
+
+**Bocian**
+
+## **2,9/5**
+
+**Polish-LoRA**
+
+## **4,1/5**
+
+Ocena ekspercka odpowiedzi, nie wynik standaryzowanego benchmarku.
+
+## **2. Analiza modelu Bocian**
 
 Największy problem znajduje się już w odpowiedzi na pierwsze pytanie.
 
@@ -42,7 +68,7 @@ Są to błędy lub niezręczne, niepasujące do kontekstu wyrażenia.
 
 Bocian zbudował rozbudowaną analizę, ale jakość językowa tej odpowiedzi jest wyraźnie słabsza od poprzednich testów.
 
-## **2. Analiza modelu Polish-LoRA**
+## **3. Analiza modelu Polish-LoRA**
 
 Tutaj interpretacja jest zdecydowanie lepsza.
 
@@ -73,29 +99,3 @@ Jest też jeden konkretny błąd w punkcie siódmym:
 > Czy sąsiad kupił nowy ciągnik?
 
 Przecież nowy ciągnik kupił rolnik. Sąsiad pożyczał jego stary sprzęt. Model zgubił tu prostą informację z tekstu.
-
-## **3. Bezpośrednie porównanie**
-
-Moja ocena tych konkretnych odpowiedzi:
-
-| Kryterium                      | Bocian | Polish-LoRA |
-| ------------------------------ | ------ | ----------- |
-| Rozpoznawanie humoru           | 3      | 4           |
-| Rozumienie kontekstu           | 3      | 4,5         |
-| Wykrywanie podtekstów          | 3,5    | 4,5         |
-| Oddzielanie faktów od domysłów | 2,5    | 3,5         |
-| Naturalność polszczyzny        | 2,5    | 4,5         |
-| Precyzja interpretacji         | 2,5    | 4           |
-| Spójność wypowiedzi            | 3      | 4           |
-
-**Wynik testu**
-
-**Bocian**
-
-# **2,9/5**
-
-**Polish-LoRA**
-
-# **4,1/5**
-
-Ocena ekspercka odpowiedzi, nie wynik standaryzowanego benchmarku.
