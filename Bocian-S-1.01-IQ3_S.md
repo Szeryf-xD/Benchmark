@@ -57,3 +57,161 @@ Dla pełnego obrazu, poniżej znajdują się informacje, które są jedynie praw
 * **Przypuszczenie 1:** Zakładamy, że w mowie potocznej Jan mógł mieć na myśli, że jeśli Marek przyjedzie, to na pewno wyjadą.
 * **Przypuszczenie 2:** Przypuszczamy, że Jan celowo skonstruował swoje zdanie tak, by mieć furtkę do pozostania w domu, nawet jeśli Marek przyjedzie.
 * **Przypuszczenie 3:** Nie wiemy, czy Jan w ogóle planował wyjazd, czy wolał zostać w domu niezależnie od pogody.
+* 
+# Pytanie 2:
+Przeczytaj poniższy tekst i przeanalizuj jego znaczenie.
+
+„Kowalski kupił sobie najnowszy komputer za 15 tysięcy złotych. Po tygodniu stwierdził, że komputer jest beznadziejny, ponieważ uruchamia się o trzy sekundy wolniej niż komputer jego sąsiada. Sąsiad natomiast powiedział, że jego komputer jest świetny, chociaż ma już pięć lat i czasami trzeba go uruchamiać dwa razy.
+
+Kowalski uznał, że sąsiad po prostu nie zna się na technologii. Po czym pochwalił się, że jego nowy komputer potrafi otworzyć przeglądarkę w zaledwie dwie sekundy, co jest przecież dowodem ogromnego postępu technologicznego”.
+
+Wykonaj analizę:
+
+1. Jaki jest główny sens tego tekstu?
+2. Czy autor używa ironii lub sarkazmu? Wskaż konkretne fragmenty.
+3. Jakie błędy logiczne popełnia Kowalski?
+4. Czy cena komputera jest dowodem jego jakości? Wyjaśnij.
+5. Jakie ukryte założenia można znaleźć w wypowiedziach bohaterów?
+6. Napisz krótką, inteligentną odpowiedź, którą można by skierować do Kowalskiego, zachowując lekko ironiczny ton, ale bez obrażania go.
+
+Nie ograniczaj się do streszczenia. Interpretuj kontekst, intencje i znaczenie wypowiedzi.
+
+# Odpowiedz 2:
+# Analiza tekstu
+
+## 1. Główny sens tekstu
+
+To krótka **parable o ludzkiej naturze i marnowaniu uwagi** — nie o technologii, lecz o tym, jak ludzie mierzą postęp i jak mylą narzędzia z celami.
+
+Wierutalna treść: Kowalski kupił coś za 15 tysięcy złotych i jest niezadowolony z powodu trzysekundowej różnicy, podczas gdy sąsiad jest zadowolony z pięcioletniej, „dwurozrzutowej” maszyny. Autor nie opowiada o komputerach — opowiada o **kolejności przywiązywania wagi do tego, co nie ma znaczenia**.
+
+W głębszym ujęciu tekst dotyka trzech rzeczy:
+
+- **Prognostykacja vs. praktymatyka** — Kowalski mierzy wartość przez parametry (spekifikację), sąsiad przez użyteczność („działa, więc jest świetny”).
+- **Nieskończoność porównań** — „komputer sąsiada” to zaledwie pierwszy krok; za nim będą sąsiedzi z nowszym komputerem, z lepszym GPU, z innym systemem. Kowalski wszedł w gonitwę, która nie ma mety.
+- **Zasłona dymna** — bohater jest zajęty mikroskopijnym parametrem, bo to łatwiej niż zmierzyć się z tym, co naprawdę istotne (np. „do czego tego używam?”).
+
+Utwór jest więc **satyrą obyczajową**, nie technologiczną. Technologia jest tylko pretekstem.
+
+---
+
+## 2. Ironia i sarkazm — wskaźniki
+
+Tekst jest nasycony ironią; autor używa jej konsekwentnie, budując napięcie między tonem a treścią:
+
+**a) Ironia sytuacyjna (najmocniejsza):**
+> *„Kowalski kupił sobie najnowszy komputer za 15 tysięcy złotych. Po tygodniu stwierdził, że komputer jest beznadziejny, ponieważ uruchamia się o trzy sekundy wolniej niż komputer jego sąsiada.”*
+
+Zderzenie: 15 000 zł vs. 3 sekundy. Rozmiar problemu jest nieproporcjonalny do rozmiaru sprawy — to typowa ironia through incongruity. „Beznadziejny” to słowo z dziedziny katastrofy, użyte wobec trzysekundowego opóźnienia.
+
+**b) Ironia tonu (bombastyczna proza w opisie błahego wydarzenia):**
+> *„pochwalił się, że jego nowy komputer potrafi otworzyć przeglądarkę w zaledwie dwie sekundy, co jest przecież dowodem ogromnego postępu technologicznego”*
+
+Słowa „zaledwie” i „ogromny postęp” są celowo nieproporcjonalne do opisu (otwieranie przeglądarki). To **ironia w stylu podwyższenia**: autor udaje, że opisuje przełom, opisując czynność, która jest banalna.
+
+**c) Ironia dialozgowa (sąsiad jako „kontrast”):**
+> *„choć ma już pięć lat i czasami trzeba go uruchamiać dwa razy”*
+
+Konstrukcja „choć… i jednak” ujawnia, że sąsiad **nie bierze udziału w tym porównaniu** — a to właśnie on wychodzi z tekstu lepiej. Autor ukazuje go lekko szyderczo („czasami trzeba go uruchamiać dwa razy”), ale jednocześnie z humorem, który odsyła do arogancji Kowalskiego.
+
+**d) Ukryta ironia strukturalna — niespójność liczb:**
+Kowalski mówi o 3 sekundach różnicy, a potem chwali się 2 sekundami na otwarcie przeglądarki. To różne pomiary (rozruch systemu vs. uruchomienie aplikacji), ale **mieszanie metryk jest częścią żartu**: bohater pseudo-naukowo mierzy to, co nie da się zmierzyć w sposób obiektywny. Autor celowo pokazuje, że Kowalski myli pomiar z miarą.
+
+**e) Sarkazm:** obecny głównie w myśli Kowalskiego (nie w głosie narratora) — np. przekonanie, że posiadanie droższego sprzętu czyni go znać się na technologii. Narrator nie sarkanizuje wprost, lecz **buduje sytuację, w której sarkazm jest nieunikniony**.
+
+---
+
+## 3. Błędy logiczne Kowalskiego
+
+Kowalski popełnia ich kilka, i to każdy z innej kategorii:
+
+**1. Błąd metryki (false metric / miara nieistotna).**
+Postęp technologiczny mierzy się złożonością rozwiązywanych problemów, wydajnością w realnych scenariuszach, użytecznością. „Sekundy otwierania przeglądarki” to **proxy, które wyczerpało swoją używalność** — w 2024 r. różnice w tej mierze są poniżej progu wyczuwalnego ludzkiego. Kowalski optymalizuje wskaźnik, który przestał być miarą.
+
+**2. Non sequitur.**
+> *„otwiera przeglądarkę w dwie sekundy, co jest dowodem ogromnego postępu”*
+
+Szybkość uruchamiania aplikacji nie jest logically powiązana z „postępem technologicznym” jako takim. To błąd odskoku: od konkretnej cechy do ogólnej tezy.
+
+**3. Błąd potwierdzenia / ukierunkowane wnioskowanie (motivated reasoning).**
+Kowalski kupił komputer **z góry** postanowił, że jest świetny, a po tygodniu szuka argumentów, które potwierdzają jego decyzję (albo ją kompensują). Jego „stwierdzenie” nie jest wnioskowaniem — jest **racjonalizacją**.
+
+**4. Podwójny standard (special pleading).**
+Jeśli sąsiad ma pięcioletni komputer, to „powinien być wolniejszy” — ale Kowalski ignoruje, że jego własny kryterium („liczy się szybkość”) **obalałoby jego własną pozycję**, gdybyapplykować je konsekwentnie. Wybiera kryteria korzystne dla siebie i ignoruje te nie.
+
+**5. Argumentum ad ignorantiam / ad hominem.**
+> *„sąsiad po prostu nie zna się na technologii”*
+
+To nie jest odpowiedź na argument, lecz **odwołanie do kompetencji przeciwnika**. Co więcej — Kowalski, który nie potrafi określić, co liczy się w technologii, a co nie, paradoksalnie dowodzi, że sam nie zna się na niej najlepiej.
+
+**6. Cherry picking (wybór danych).**
+Porównuje jedną cechę (rozruch) i pomija wszystkie inne (wydajność w pracy, niezawodność, koszt używania, komfort). To „testowanie” produktu przez jeden parametr — metodologia niedopuszczalna.
+
+**7. Błąd odwrócenia przyczyny i skutku.**
+Kowalski zakłada, że drogość = jakość = zadowolenie. Kiedy zadowolenie nie pojawia się, obwinia sprzęt, a nie własne oczekiwania.
+
+---
+
+## 4. Czy cena jest dowodem jakości?
+
+**Nie — cena jest sygnałem, ale nie dowodem jakości.** To kluczowe rozróżnienie:
+
+**a) Cena to informacja o pozycjonowaniu, nie o użyteczności.**
+15 000 zł to w dużej mierze: marża, koszt marketingu, opłaty za certyfikaty, VAT, koszt dystrybucji i — w przypadku „najnowszych” modeli — **dopłata za nowość** (tzw. premium za launch). Żaden z tych składników nie przekłada się na to, jak szybko komputer otwiera przeglądarkę.
+
+**b) Cena jest względna i historyczna.**
+Za 15 000 zł w 2000 r. kupiono maszynę, która liczyła w dziesiątkach procent mniej niż współczesny smartfon. „Drogie” nie znaczy „doskonałe” — znaczy „wycenione w danym momencie na danym rynku”.
+
+**c) Cena nie chroni przed rozczarowaniem.**
+Kowalski właśnie to udowadnia: zapłacił 15 000 zł i jest niezadowolony. **Cena gwarantuje wydatek, nie satysfakcję.**
+
+**d) Prawdziwa miara to stosunek wartości do ceny (value for money).**
+Wartość to funkcja: (użyteczność + niezawodność + komfort) / cena. Pięcioletni komputer sąsiada, który „po prostu działa”, może mieć wyższy wskaźnik wartości niż nowy sprzęt, który wzywa się do porównań sekundowych.
+
+**e) Efekt uboczny: cena bywa sygnałem negatywnym.**
+W modelach „premium za nowość” wysoka cena oznacza często, że **płacisz za to, co inne firmy jeszcze nie wypuściły** — czyli za niepewną wartość.
+
+**Wniosek:** cena jest dowodem tego, ile Kowalski chciał zapłacić — nie dowodem tego, co kupił.
+
+---
+
+## 5. Ukryte założenia
+
+**U Kowalskiego:**
+- *„Nowsze = lepsze”* — linearity progress assumption.
+- *„Drogie = dobre”* — price-quality heuristic.
+- *„Postęp można zmierzyć w sekundach”* — redukcjonizm: złożenie złożonego zjawiska (technologia) do jednej liczby.
+- *„Skoro sąsiad nie zna się na technice, to ja muszę mieć rację”* — **asumpta kompetencji przez posiadanie** (posiadanie sprzętu = wiedza o nim).
+- *„Jeśli sprzęt jest beznadziejny, to wina sprzętu”* — brak refleksji nad własnymi oczekiwaniami i sposobem użytkowania.
+- *„Porównanie z sąsiadem jest miarą obiektywną”* — asumpta, że „sąsiad” to sensowny punkt odniesienia (a nie np. ktoś, kto robi to samo za 5 000 zł).
+
+**U sąsiada (rzadziej zauważane, ale obecne):**
+- *„Działa = świetny”* — pragmatyczna asumpta, że wartość sprzętu jest w jego używalności, nie w parametrach.
+- *„Kowalski przesadza”* — cicha asumpta, że trzy sekundy to nic warte (co autor częściowo potwierdza).
+- *„Mój pięcioletni sprzęt i tak daje radę”* — asumpta o **wystarczalności** (wystarczy to, co potrzebne).
+
+**Wspólne obu bohaterom (i to jest najciekawsze):**
+- Oba postacie **przyjmują, że liczy się szybkość uruchamiania** — nikt nie podważa samej ramy porównania. Cały spór toczy się wewnątrz błędnego założenia.
+- Oba zakładają, że **postęp technologiczny jest linialny i mierzalny** — co jest właśnie tym, co autor poddaje cichej krytyce.
+
+---
+
+## 6. Odpowiedź do Kowalskiego (lekko ironiczna, bez obrazy)
+
+> „Pani/panie Kowalski, muszę przyznać — Twoja maszyna wygrywa. Została zaprojektowana tak, żeby otwierać przeglądarkę w dwie sekundy, i to robi idealnie. Sąsiad w tej samej dyscyplinie radzi sobie o trzy sekundy gorzej, a i tak musi wciskać przycisk dwa razy.
+>
+> Jedyna uwaga: postęp technologiczny liczy się od tego, co ludzie potrafią zrobić — nie od tego, ile sekund ma się przeglądarka. Jeśli chcesz, żeby ktoś uznał Twój komputer za dowód postępu, może się przydać argument, który jest w stanie pokonać coś innego niż trzy sekundy. Ale to już moja próba wejścia w teoretycznie przegraną dyskusję.”
+
+**Dlaczego taka forma:**
+- Utrzymuje ton żartobliwy („muszę przyznać — wygrywasz”), więc nie obraża.
+- Oddaje ironię sytuacji (15 000 zł vs. sekundy) bez ataku personalnego.
+- Kończy na kwestii merytorycznej (miara postępu), a nie na ocenie osoby.
+- Kontynuuje metaforę tekstu, więc brzmi jak dalszy ciąg rozmowy, a nie wyrok.
+
+---
+
+## Podsumowanie analityczne
+
+Tekst jest **konkretnie śmieszny, ale stricte mądry**. Jego siła polega na tym, że autor nie mówi wprost „Kowalski jest arogantem” — instead, buduje sytuację, w której **sam Kowalski się zdyskwalifikowuje**, chwaląc się z czegoś, co on sam uznał za przełom. Ironia działa tu nie jako ozdoba, lecz jako **metoda dowodowa**: pokazuje, że Kowalski myli miarę, zanim zdąży cokolwiek powiedzieć.
+
+Najgłębsza warstwa: **problem Kowalskiego nie leży w komputerze, lecz w tym, że wybrał złą kategorię myślenia.** Można kupić najnowszy sprzęt za 15 000 zł i nadal nie zrozumieć, po co się go kupuje. Sąsiad z pięcioletnią „dwurozrzutową” maszyną rozumie to lepiej, niż by chciał.
