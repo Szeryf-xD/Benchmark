@@ -281,3 +281,28 @@ W kontekście analizowanej rozmowy kluczowe jest rozróżnienie tych dwóch poj�
 *   **Logiczny dowód:** To ciąg rozumowania lub zestaw twierdzeń oparty na faktach, z którego poprawnie (wnioskowniem) wynika teza. Dowód wymaga obiektywnej weryfikowalności (np. „Widziałem B napastującego kota o imieniu Mruczek wczoraj o 20:00”).
 
 **Wniosek:** Osoba A próbowała zastąpić logiczny dowód (który jest niemożliwy do sformułowania w ramach samego pytania) samą presupozycją językową (użycie czasu przeszłego w czasowniku). Z logicznego punktu widzenia to, że ktoś używa określonej konstrukcji gramatycznej, nie jest w żaden sposób równoważne z dowodem rzeczywistego istnienia danej rzeczywistości.
+
+# Pytanie 4
+Przeanalizuj poniższą rozmowę:
+
+Rolnik: „Kupiłem nowy ciągnik. Ma 200 koni mechanicznych”.
+
+Sąsiad: „No to teraz pewnie twoje pole samo będzie się orało”.
+
+Rolnik: „Tak, a jak skończy, to jeszcze sąsiadowi za darmo zaorze”.
+
+Sąsiad: „Widzę, że kupiłeś nie tylko ciągnik, ale również poczucie humoru”.
+
+Rolnik: „Nie, poczucie humoru miałem wcześniej. Ciągnik kupiłem dlatego, że sąsiad ciągle pożyczał mój stary”.
+
+Odpowiedz:
+
+1. Czy rozmówcy mówią dosłownie, czy posługują się ironią?
+2. Jaka jest intencja pierwszej wypowiedzi sąsiada?
+3. Czy rolnik rozumie żart sąsiada, czy odbiera go jako krytykę?
+4. Co sugeruje ostatnia wypowiedź rolnika o relacjach między sąsiadami?
+5. Czy w rozmowie pojawia się ukryta krytyka zachowania sąsiada?
+6. Wyjaśnij różnicę między ironią, sarkazmem i żartem sytuacyjnym.
+7. Wskaż, których informacji nie można jednoznacznie wywnioskować z rozmowy.
+
+Nie ograniczaj się do analizy słownikowej. Zwróć uwagę na kontekst, relacje między rozmówcami, humor i podwójne znaczenie wypowiedzi.
