@@ -6,7 +6,7 @@
   --host 127.0.0.1 \
   --port 18080
  ```
-# Pytanie 1:
+# Pytanie 1
 Odpowiedz na poniższe zadanie, używając wyłącznie języka polskiego.
 
 Jan powiedział do Piotra:
@@ -27,7 +27,7 @@ Odpowiedz na pytania:
 Nie dopowiadaj faktów, których nie ma w treści. Oddziel informacje pewne od przypuszczeń.
 
 
-# Odpowiedz 1:
+# Odpowiedz 1
 Oto szczegółowa analiza sytuacji, z zachowaniem wymogów logiki i jasnego oddzielenia faktów od domysłów.
 
 ### Informacje pewne (twarde fakty z tekstu)
@@ -66,7 +66,7 @@ Dla pełnego obrazu, poniżej znajdują się informacje, które są jedynie praw
 * **Przypuszczenie 2:** Przypuszczamy, że Jan celowo skonstruował swoje zdanie tak, by mieć furtkę do pozostania w domu, nawet jeśli Marek przyjedzie.
 * **Przypuszczenie 3:** Nie wiemy, czy Jan w ogóle planował wyjazd, czy wolał zostać w domu niezależnie od pogody.
 
-# Pytanie 2:
+# Pytanie 2
 Przeczytaj poniższy tekst i przeanalizuj jego znaczenie.
 
 „Kowalski kupił sobie najnowszy komputer za 15 tysięcy złotych. Po tygodniu stwierdził, że komputer jest beznadziejny, ponieważ uruchamia się o trzy sekundy wolniej niż komputer jego sąsiada. Sąsiad natomiast powiedział, że jego komputer jest świetny, chociaż ma już pięć lat i czasami trzeba go uruchamiać dwa razy.
@@ -84,7 +84,7 @@ Wykonaj analizę:
 
 Nie ograniczaj się do streszczenia. Interpretuj kontekst, intencje i znaczenie wypowiedzi.
 
-# Odpowiedz 2:
+# Odpowiedz 2
 # Analiza tekstu
 
 ## 1. Główny sens tekstu
