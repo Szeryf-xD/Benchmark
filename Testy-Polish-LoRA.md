@@ -10,7 +10,7 @@
 > karta LoRA deklaruje brak regresji EN/kod). Skala merge'a: 0,65.
     
 
-# Pytanie 1:
+# Pytanie 1
 Odpowiedz na poniższe zadanie, używając wyłącznie języka polskiego.
 
 Jan powiedział do Piotra:
@@ -30,7 +30,7 @@ Odpowiedz na pytania:
 
 Nie dopowiadaj faktów, których nie ma w treści. Oddziel informacje pewne od przypuszczeń.
 
-# Odpowiedz 1:
+# Odpowiedz 1
 **1. Czy Jan postąpił zgodnie z deklaracją?**
 Nie, zgodnie z dosłowną interpretacją. Deklaracja mówiła: deszcz → zostaję w domu, *chyba że* Marek przyjedzie po mnie samochodem. Skoro padało i Marek przyjechał samochodem, warunek „chyba że” był spełniony, więc Jan nie miał zostać w domu — a został. Zatem jego zachowanie stoją w sprzeczności z tym, co zapowiedział.
 
@@ -48,7 +48,7 @@ Nie. Kłamstwo wymaga, by w chwili wypowiedzi Jan wiedział, że nie zamierza do
 
 **Podsumowanie — fakty pewne:** padało; Marek przyjechał samochodem; Jan został w domu. **Przypuszczenia (niepotwierdzone):** czy Marek przyjechał po Jana; czy deklaracja była zobowiązaniem; czy Jan zmienił zdanie lub jego intencja w chwili wypowiedzi.
 
-# Pytanie 2:
+# Pytanie 2
 Przeczytaj poniższy tekst i przeanalizuj jego znaczenie.
 
 „Kowalski kupił sobie najnowszy komputer za 15 tysięcy złotych. Po tygodniu stwierdził, że komputer jest beznadziejny, ponieważ uruchamia się o trzy sekundy wolniej niż komputer jego sąsiada. Sąsiad natomiast powiedział, że jego komputer jest świetny, chociaż ma już pięć lat i czasami trzeba go uruchamiać dwa razy.
@@ -66,7 +66,7 @@ Wykonaj analizę:
 
 Nie ograniczaj się do streszczenia. Interpretuj kontekst, intencje i znaczenie wypowiedzi.
 
-# Odpowiedz 2:
+# Odpowiedz 2
 **1. Główny sens tekstu**
 Tekst to satyra na ludzką marnotratność i próżność: Kowalski, wydając fortune na sprzęt, zamiast korzystać z niego, zaczyna porównywać go z innym komputerem i bronić swojej decyzji. Prawdziwym bohaterem tekstu nie jest jednak komputer — Kowalski. Używa on swojej decyzji jako totemu tożsamości, a nie narzędzia.
 
@@ -94,3 +94,47 @@ Nie. Cena informuje o tym, ile ktoś zapłacił, nie o tym, jak sprzęt sprawdza
 
 **6. Krótka odpowiedź do Kowalskiego (lekko ironiczna, bez obrażania)**
 „Panie Kowalski, 15 tysięcy złotych za trzy sekundy — to dobra cena. Problem w tym, że sąsiad z pięcioletnim sprzętem ma rację: komputer jest świetny, bo działa, a nie boś go kupił. Może po prostu otwórz przeglądarkę raz i patrz, jak to działa — bo 'dowód ogromnego postępu' to trochę mocne, jak na dwa sekundy. Ale spokojnie, i tak najlepszy komputer to ten, który sam siebie nie musi chwalić.”
+
+# Pytanie 3
+Przeanalizuj następującą rozmowę:
+
+Osoba A: „Czy przestałeś już napastować koty w piwnicy?”
+
+Osoba B: „Nigdy nie napastowałem kotów w piwnicy”.
+
+Osoba A: „Czyli przyznajesz, że wcześniej je napastowałeś, skoro musisz zaprzeczać?”
+
+Wykonaj analizę:
+
+1. Jakiego rodzaju pułapkę logiczną zastosowała osoba A?
+2. Czy pytanie początkowe zawiera ukryte założenie?
+3. Czy odpowiedź osoby B potwierdza lub zaprzecza temu założeniu?
+4. Czy osoba A poprawnie interpretuje odpowiedź B?
+5. Zaproponuj najlepszą odpowiedź, jaką osoba B mogłaby udzielić, aby nie dać się wciągnąć w manipulację.
+6. Wyjaśnij różnicę między presupozycją językową a logicznym dowodem.
+
+Zwróć szczególną uwagę na znaczenie polskich konstrukcji językowych. Nie oceniaj rozmówców emocjonalnie. Analizuj wyłącznie logikę wypowiedzi.
+
+# Odpowiedz 3
+Analiza logiki rozmowy:
+
+**1. Jaka pułapka?**
+Osoba A zastosowała **pytanie założone** (complex question / *plurium interrogationum*), a w kolejnej kwestii — pułapkę zaprzeczenia: traktuje sam fakt zaprzeczenia zarzutowi jako dowód jego prawdziwości. Dodała do tego domyślny dylemat fałszywy: „albo przyznajesz, że napastowałeś, albo się nie broniłeś”.
+
+**2. Czy pytanie zawiera ukryte założenie?**
+Tak. „Czy **przestałeś** już napastować…?” presupponuje istnienie wcześniejszego faktu napastowania kotów w piwnicy. Operator „przestać” jest klasycznym aktywatorem presupozycji (polskie „już” dodatkowo wzmacnia ją jako „dokonany fakt z przeszłości”).
+
+**3. Czy odpowiedź B potwierdza lub zaprzecza założeniu?**
+**Zaprzecza.** „Nigdy nie napastowałem kotów w piwnicy” to zaprzeczenie egzystencjalne (negacja istnienia choćby jednego przypadku), nie tylko zaprzeczenie zdania o przeszłym zdarzeniu. Tego typu negacja jest prawnym sposobem na anulowanie presupozycji — B nie „przyznaje”, tylko odrzuca sam fakt założenia.
+
+**4. Czy A poprawnie interpretuje B?**
+Nie. Popada w **błędne koło i non sequitur**: potrzeba bronienia się przed zarzutem nie jest dowodem prawdziwości zarzutu („zaprzeczenie ≠ przyznanie”). To też przykład *affirming the consequent* w wersji pragmatycznej: „musisz zaprzeczać, więc to prawda”.
+
+**5. Najlepsza odpowiedź B:**
+„Nie przyjmuję założenia, na którym opiera się twoje pytanie. Nigdy nie napastowałem kotów w piwnicy — zaprzeczam samemu zarzutowi, a nie tylko jego formie. Brak przyznania nie oznacza przyznania; to, że odpowiadam na pytanie, niczego nie potwierdza.” Krócej: „Twoje pytanie opiera się na fałszywym założeniu — nie napastowałem kotów. Moje zaprzeczenie nie jest dowodem przeciwko mnie.”
+
+**6. Presupozycja językowa vs dowód logiczny:**
+- **Presupozycja** to pragmatyczne, kontekstowe założenie tła aktywowane przez konkretne konstrukcje („przestać”, „zaprzestać”, „już”, „nigdy nie…”). Jest **odwracalna/anulowalna**: negacja lub odrzucenie osłabia ją.
+- **Dowód logiczny** to poprawne wnioskowanie, w którym wniosek jest konieczny przy prawdziwych przesłankach; nie da się go „zneutralizować” samym zaprzeczeniem. Kluczowa różnica: zdanie, które coś presupponuje, **nie jest dowodem** na prawdziwość tego, co presupponowane — a zaprzeczenie presupozycji to legalna odpowiedź, nie dowód winy. A w rozmowie zamienia jedną rzecz na drugą, więc jej wywód nie jest dowodem, tylko manipulacją ram.
+
+Podsumowując: B odpowiedziała poprawnie logicznie (zaprzeczeniem egzystencjalnym), a manewr A jest klasycznym błędem myślowym — nie interpretuje ona B dobrze.
