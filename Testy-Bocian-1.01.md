@@ -306,3 +306,36 @@ Odpowiedz:
 7. Wskaż, których informacji nie można jednoznacznie wywnioskować z rozmowy.
 
 Nie ograniczaj się do analizy słownikowej. Zwróć uwagę na kontekst, relacje między rozmówcami, humor i podwójne znaczenie wypowiedzi.
+
+# Odpowiedz 4
+Oto szczegółowa analiza przedstawionej rozmowy, z uwzględnieniem kontekstu, relacji i subtekstu:
+
+**1. Czy rozmówcy mówią dosłownie, czy posługują się ironią?**
+Rozmówcy posługują się głównie ironią, przesadą (hiperbolarozą) i żartobliwym tonem, a nie dosłownym przekazem. 
+* Pierwsze zdanie sąsiada („twoje pole samo będzie się orało”) to ironia – wcale nie sugeruje, że maszyna zrobi wszystko za człowieka, lecz wręcz przeciwnie: 200-konny sprzęt oznacza po prostu dużo więcej pracy i wysiłku dla rolnika. 
+* Odpowiedź rolnika to z kolei żartobliwa przesada (obietnica zaorania pola sąsiada „za darmo”), która ma na celu zdemontowanie sąsiadowskiego żartu i zwrócenie go w przeciwnym kierunku. 
+
+**2. Jaka jest intencja pierwszej wypowiedzi sąsiada?**
+Intencją sąsiada jest swawolna drażnka i zrelaksowany żart z „zabawki”, którą nabył rolnik. Sąsiad celowo zafałszowuje obraz rzeczywistości (technologia nie zrobi wszystka za człowieka), by wyśmiać potencjalne euforze po nowym zakupie. To typowa męska, sąsiedzka wymiana zdań o nowym sprzęcie (tzw. „gadowszczyzna” czy nowym aucie), połączona z lekceważącym uśmiechem do wydatku.
+
+**3. Czy rolnik rozumie żart sąsiada, czy odbiera go jako krytykę?**
+Rolnik w pełni rozumie żart, co najlepiej widać w jego błyskawicznej, przesadnej odpowiedzi. Nie odbiera on wypowiedzi sąsiada jako poważnej krytyki czy ataku, lecz traktuje ją jako zaproszenie do zabawy słownej. Zauważa absurdy sytuacji (samoczynne oranie) i buduje na nich własny, jeszcze silniejszy żart (oranie pola sąsiada).
+
+**4. Co sugeruje ostatnia wypowiedź rolnika o relacjach między sąsiadami?**
+Ostatnia wypowiedź ujawia bardzo bliskie, nieformalne relacje. Rolnik czuje się na tyle bezpiecznie w tej relacji, że może w bardzo bezpośredni (choć przełożony na żartobliwy ton) sposób postawić granicę. Zamiast wygadywać pretensje w złości (co mogłoby zepsuć relację), używa humoru, by przekazać sąsiadowi komunikat: „przestań mi pożyczać, mam teraz swój”. Świadczy to o tym, że sąsiedzi znają się na sobie i potrafią rozwiązywać problemy bez otwartego konfliktu.
+
+**5. Czy w rozmowie pojawia się ukryta krytyka zachowania sąsiada?**
+Tak, krytyka jest kluczowym elementem tej rozmowy, choć ubrana w formę autoironii i żartu. Powód zakupu nowego ciągnika to w 100% chęć uniezależnienia się od sąsiada. Wypowiedź rolnika to bardzo dobitny, pasywno-agresywny (choć przyjazny) zarzut: sąsiad pożyczał sprzęt na tyle często lub w taki sposób, że stało się to dla rolnika uciążliwe na tyle, by wydawać duże pieniądze na nowy sprzęt tylko po to, by tego ustawić.
+
+**6. Wyjaśnij różnicę między ironią, sarkazmem i żartem sytuacyjnym (na bazie kontekstu):**
+*   **Ironia:** Polega na celowym odwróceniu znaczenia lub wyolbrzymieniu, by zasugerować coś przeciwnego. W rozmowie: sąsiad mówi o „samoczynnym oraniu”, sugerując w rzeczywistości, że rolnik będzie musiał pracować jeszcze więcej.
+*   **Sarkazm:** Jest ostrzejszą, gorszącą formą ironii, zwykle wymierzoną w konkretną osobę z celem jej skrytykowania. W tej rozmowie nie ma ostrego sarkazmu – sąsiad używa raczej łagodnej, przyjacielskiej ironii. Gdyby sąsiad powiedział: „Zawsze myślisz, że masz maszyny, a tak tylko je niszczysz”, byłby to sarkazm.
+*   **Żart sytuacyjny (hiperbola/przesada):** Polega na wyolbrzymieniu pewnego faktu w celu komicznym. W rozmowie: obietnica rolnika, że „skończywszy, za darmo zaorze sąsiadowi pole”, to czysta, humorystyczna przesada mająca zrelaksować atmosferę.
+
+**7. Wskaż, których informacji nie można jednoznacznie wywnioskować z rozmowy:**
+Mimo że dialog jest pełen znaczeń, szereg szczegółów umyka jednoznacznej interpretacji:
+*   Nie wiemy, jak często i na jak długo sąsiad pożyczal stary ciągnik (raz w roku czy codziennie?).
+*   Nie wiemy, co stało się ze średnim/starym ciągnikiem (sprzedany, zepsuty, przekazany synowi?).
+*   Nie wiemy, czy sąsiad faktycznie wolałby pożyczać, czy woli mieć własny sprzęt (choć jego reakcja sugeruje, że żart przyjęte).
+*   Nie wiemy, czy sąsiad w ogóle posiada swój własny sprzęt, czy w ogóle jest w rolnictwie (może w ogóle nie interesować się ciągnikami).
+*   Nie wiemy, jaki jest stosunek ekonomiczny – czy kupno ciągnika za 200 KM był ogromnym wydatkiem dla rolnika, czy może standardową inwestycją.
