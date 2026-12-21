@@ -57,7 +57,7 @@ Dla pełnego obrazu, poniżej znajdują się informacje, które są jedynie praw
 * **Przypuszczenie 1:** Zakładamy, że w mowie potocznej Jan mógł mieć na myśli, że jeśli Marek przyjedzie, to na pewno wyjadą.
 * **Przypuszczenie 2:** Przypuszczamy, że Jan celowo skonstruował swoje zdanie tak, by mieć furtkę do pozostania w domu, nawet jeśli Marek przyjedzie.
 * **Przypuszczenie 3:** Nie wiemy, czy Jan w ogóle planował wyjazd, czy wolał zostać w domu niezależnie od pogody.
-* 
+
 # Pytanie 2:
 Przeczytaj poniższy tekst i przeanalizuj jego znaczenie.
 
