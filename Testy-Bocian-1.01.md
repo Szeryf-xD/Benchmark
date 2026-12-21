@@ -6,6 +6,8 @@
   --host 127.0.0.1 \
   --port 18080
  ```
+ > localhost-pl/Bocian-35B-A3B-GGUF (Hugging Face)
+
 # Pytanie 1
 Odpowiedz na poniższe zadanie, używając wyłącznie języka polskiego.
 
