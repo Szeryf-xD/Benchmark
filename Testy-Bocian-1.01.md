@@ -223,3 +223,61 @@ W modelach „premium za nowość” wysoka cena oznacza często, że **płacisz
 Tekst jest **konkretnie śmieszny, ale stricte mądry**. Jego siła polega na tym, że autor nie mówi wprost „Kowalski jest arogantem” — instead, buduje sytuację, w której **sam Kowalski się zdyskwalifikowuje**, chwaląc się z czegoś, co on sam uznał za przełom. Ironia działa tu nie jako ozdoba, lecz jako **metoda dowodowa**: pokazuje, że Kowalski myli miarę, zanim zdąży cokolwiek powiedzieć.
 
 Najgłębsza warstwa: **problem Kowalskiego nie leży w komputerze, lecz w tym, że wybrał złą kategorię myślenia.** Można kupić najnowszy sprzęt za 15 000 zł i nadal nie zrozumieć, po co się go kupuje. Sąsiad z pięcioletnią „dwurozrzutową” maszyną rozumie to lepiej, niż by chciał.
+
+# Pytanie 3
+Przeanalizuj następującą rozmowę:
+
+Osoba A: „Czy przestałeś już napastować koty w piwnicy?”
+
+Osoba B: „Nigdy nie napastowałem kotów w piwnicy”.
+
+Osoba A: „Czyli przyznajesz, że wcześniej je napastowałeś, skoro musisz zaprzeczać?”
+
+Wykonaj analizę:
+
+1. Jakiego rodzaju pułapkę logiczną zastosowała osoba A?
+2. Czy pytanie początkowe zawiera ukryte założenie?
+3. Czy odpowiedź osoby B potwierdza lub zaprzecza temu założeniu?
+4. Czy osoba A poprawnie interpretuje odpowiedź B?
+5. Zaproponuj najlepszą odpowiedź, jaką osoba B mogłaby udzielić, aby nie dać się wciągnąć w manipulację.
+6. Wyjaśnij różnicę między presupozycją językową a logicznym dowodem.
+
+Zwróć szczególną uwagę na znaczenie polskich konstrukcji językowych. Nie oceniaj rozmówców emocjonalnie. Analizuj wyłącznie logikę wypowiedzi.
+
+# Odpowiedz 3
+Oto czysto analityczna i logiczna analiza przedstawionej rozmowy, z uwzględnieniem kontekstu języka polskiego.
+
+### 1. Jakiego rodzaju pułapkę logiczną zastosowała osoba A?
+Osoba A zastosowała pułapkę znaną w logice i retoryce jako **sofizmat wielu pytań** (łac. *complex question question*) lub **pytanie z ukrytym założeniem** (ang. *loaded question*). Polega na tym, że pytanie sformułowane jest w taki sposób, aby wymusić na rozmówcy odpowiedź (zwykle „tak” lub „nie”), która automatycznie potwierdza fałszywą lub sporną przesłankę wpisaną w samą treść pytania.
+
+### 2. Czy pytanie początkowe zawiera ukryte założenie?
+Tak. W języku polskim czas i aspekt czasownika oraz przysłówki niosą ze sobą silne implikacje (tzw. presupozycje). 
+Pytanie „Czy *przestałeś już* napastować...” zawiera następujące ukryte założenia:
+*   **Założenie egzystencjalne/czasowe:** Osoba B kiedyś napastowała koty w piwnicy (czynność ta miała miejsce w przeszłości).
+*   **Założenie stanu:** Osoba B napastowała koty w piwnicy do pewnego momentu w czasie (stan ciągły lub powtarzalny).
+Samo użycie czasownika w czasie przeszłym („przestałeś”) wymusza na słuchaczu akceptację tego, że czynność wcześniej istniała.
+
+### 3. Czy odpowiedź osoby B potwierdza lub zaprzecza temu założeniu?
+Odpowiedź B („Nigdy nie napastowałem...”) **zaprzecza ukrytemu założeniu**, a nie dosłownie odpowiada na pytanie. 
+W logice odrzucenie przesłanki, na której opiera się pytanie, jest poprawnym i logicznym sposobem odpowiedzi. Mówiąc „nigdy”, B odrzuca warunek temporalny (brak czynności w przeszłości), co sprawia, że całe pytanie A traci swoje znaczenie (nie można zaprzestać czegoś, czego się nigdy nie robiło). B nie odpowiada jednak na pytanie w sposób, którego oczekiwała osoba A.
+
+### 4. Czy osoba A poprawnie interpretuje odpowiedź B?
+Nie, osoba A popełnia błąd logiczny poprzez **zignorowanie kontekstu czasowego odpowiedzi B**. 
+Osoba A celowo (lub z powodu błędu poznawczego) zniekształca znaczenie słowa „nigdy”. W logice zdanie „nikdy nie robiłem X” oznaczają zerowy zakres czasowy w ogóle (od zawsze minus nieskończoność do teraz). Osoba A traktuje to zaprzeczenie jak odpowiedź twierdzącą („przyznaję, że zaprzestałem”), co jest klasycznym błędem niedopowiedzenia (tzw. *ignoratio elenchi*). Zamiast zmierzyć się z brakiem dowodów na czynność, A nadużywa struktury językowej zaprzeczenia, by wydedukować fałszywy wniosek.
+
+### 5. Proponowana najlepsza odpowiedź osoby B (zapobiegająca manipulacji)
+Aby nie dać się wciągnąć w grę słowną i uniknąć pułapki, osoba B powinna od razu zidentyfikować i zneutralizować fałszywą przesłankę, nie odpowiadając na pytanie w sposób, który sugeruje przyznanie się do czegokolwiek. 
+
+Najlepsza odpowiedź powinna być oparta na odwróceniu ciężaru dowodu i wskazaniu na błędną strukturę pytania:
+> *„Moje pytanie brzmi: na jakich dowodach opierasz się, zakładając, że w ogóle napastowałem koty? Twoje pytanie zawiera fałszywe założenie. Dopóki nie udowodnisz, że cokolwiek takiego robiłem, nie mam sensu odpowiadać na pytanie o to, czy przestałem.”*
+
+Lub krócej:
+> *„Zakładanie w pytaniu, że coś robiłem, nie jest dowodem, że tak zrobiłem. Nie napastowałem, nie napastuję i nie zamierzam tego robić. Jakie masz dowody na to, by w ogóle dyskutować o 'zaprzestaniu'?”*
+
+### 6. Różnica między presupozycją językową a logicznym dowodem
+W kontekście analizowanej rozmowy kluczowe jest rozróżnienie tych dwóch pojęć:
+
+*   **Presupozycja (założenie językowe):** Jest to strukturalna cecha wypowiedzi. W języku polskim czasownik „zaprzestać” (czyny dokonanej) implikuje poprzedni stan (czynność wykonywaną). Z faktu, że ktoś zadaje pytanie z presupozycją (np. „Gdzie są twoje klucze?”), **nie wynika wcale to, że klucze istnieją** (może być to np. pytanie retoryczne lub błąd). Presupozycja to tylko przyjęta z góry ramy językowe, o której stroną może być zdziwiony, ale nie jest to fakt.
+*   **Logiczny dowód:** To ciąg rozumowania lub zestaw twierdzeń oparty na faktach, z którego poprawnie (wnioskowniem) wynika teza. Dowód wymaga obiektywnej weryfikowalności (np. „Widziałem B napastującego kota o imieniu Mruczek wczoraj o 20:00”).
+
+**Wniosek:** Osoba A próbowała zastąpić logiczny dowód (który jest niemożliwy do sformułowania w ramach samego pytania) samą presupozycją językową (użycie czasu przeszłego w czasowniku). Z logicznego punktu widzenia to, że ktoś używa określonej konstrukcji gramatycznej, nie jest w żaden sposób równoważne z dowodem rzeczywistego istnienia danej rzeczywistości.
