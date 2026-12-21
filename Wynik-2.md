@@ -2,8 +2,6 @@ Przeanalizowałem obie odpowiedzi. Mam dość ciekawy wniosek: **Bocian próbuje
 
 Ale jest tutaj coś ważniejszego niż sama poprawność analizy. Widać różnicę w jakości generowania polskiego tekstu, szczególnie w doborze słownictwa, terminologii i kontroli nad własnymi wypowiedziami.
 
-Podzielę ocenę na dwie części: test ironii oraz dodatkowy test z kotami, którego wynik również wkleiłeś.
-
 ## **1. Test ironii i kontekstu – Bocian**
 
 **Mocne strony:**
