@@ -10,7 +10,7 @@
 
 
 
-# Odpowiedz 1
+# <<< Odpowiedz 1 >>>
 Oto szczegółowa analiza sytuacji, z zachowaniem wymogów logiki i jasnego oddzielenia faktów od domysłów.
 
 ### Informacje pewne (twarde fakty z tekstu)
@@ -52,8 +52,8 @@ Dla pełnego obrazu, poniżej znajdują się informacje, które są jedynie praw
 
 
 
-# Odpowiedz 2
-# Analiza tekstu
+# <<< Odpowiedz 2 >>>
+## Analiza tekstu
 
 ## 1. Główny sens tekstu
 
@@ -192,7 +192,7 @@ Tekst jest **konkretnie śmieszny, ale stricte mądry**. Jego siła polega na ty
 
 Najgłębsza warstwa: **problem Kowalskiego nie leży w komputerze, lecz w tym, że wybrał złą kategorię myślenia.** Można kupić najnowszy sprzęt za 15 000 zł i nadal nie zrozumieć, po co się go kupuje. Sąsiad z pięcioletnią „dwurozrzutową” maszyną rozumie to lepiej, niż by chciał.
 
-# Odpowiedz 3
+# <<< Odpowiedz 3 >>>
 Oto czysto analityczna i logiczna analiza przedstawionej rozmowy, z uwzględnieniem kontekstu języka polskiego.
 
 ### 1. Jakiego rodzaju pułapkę logiczną zastosowała osoba A?
@@ -234,7 +234,7 @@ W kontekście analizowanej rozmowy kluczowe jest rozróżnienie tych dwóch poj�
 
 
 
-# Odpowiedz 4
+# <<< Odpowiedz 4 >>>
 Oto szczegółowa analiza przedstawionej rozmowy, z uwzględnieniem kontekstu, relacji i subtekstu:
 
 **1. Czy rozmówcy mówią dosłownie, czy posługują się ironią?**
